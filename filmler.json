@@ -1,0 +1,27 @@
+{
+  "aksiyon": {
+    "süper kahraman": ["The Dark Knight", "Avengers: Endgame", "Spider-Man: No Way Home", "Black Panther", "Iron Man"],
+    "casus": ["Mission Impossible", "Skyfall", "Casino Royale", "Kingsman", "Tinker Tailor Soldier Spy"],
+    "dövüş": ["John Wick", "Mad Max: Fury Road", "Ip Man", "The Raid", "Ong-Bak"]
+  },
+  "komedi": {
+    "romantik": ["Crazy Rich Asians", "10 Things I Hate About You", "Love Actually", "Notting Hill", "The Proposal"],
+    "slapstick": ["Step Brothers", "Anchorman", "Dumb and Dumber", "The Mask", "Ace Ventura"],
+    "dark": ["The Death of Stalin", "In Bruges", "Seven Psychopaths", "Fargo", "Burn After Reading"]
+  },
+  "dram": {
+    "suç": ["The Godfather", "Pulp Fiction", "Fight Club", "The Departed", "Goodfellas"],
+    "tarih": ["Schindler's List", "12 Years a Slave", "The Pianist", "Braveheart", "Gladiator"],
+    "aile": ["Forrest Gump", "The Pursuit of Happyness", "Lion", "Little Women", "A Beautiful Mind"]
+  },
+  "bilim kurgu": {
+    "uzay": ["Interstellar", "The Martian", "Gravity", "Apollo 13", "Ad Astra"],
+    "dystopya": ["The Matrix", "Blade Runner 2049", "Minority Report", "Equilibrium", "Gattaca"],
+    "zaman yolculuğu": ["Inception", "Looper", "Predestination", "Edge of Tomorrow", "Arrival"]
+  },
+  "animasyon": {
+    "macera": ["Up", "Coco", "How to Train Your Dragon", "Moana", "Kubo and the Two Strings"],
+    "çocuk": ["Toy Story", "Finding Nemo", "Zootopia", "Monsters Inc.", "Ratatouille"],
+    "çizgi film": ["Spider-Man: Into the Spider-Verse", "Shrek", "Kung Fu Panda", "The Incredibles", "Frozen"]
+  }
+}

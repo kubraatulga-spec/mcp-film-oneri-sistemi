@@ -1,0 +1,21 @@
+{
+    "aksiyon": {
+        "Mission Impossible": 0,
+        "Skyfall": 0,
+        "Casino Royale": -1,
+        "John Wick": -1,
+        "Mad Max: Fury Road": 1,
+        "Ip Man": 1,
+        "Kingsman": -1,
+        "Tinker Tailor Soldier Spy": 2
+    },
+    "animasyon": {
+        "Coco": 1,
+        "How to Train Your Dragon": 1
+    },
+    "bilim kurgu": {
+        "Interstellar": -1,
+        "The Martian": -1,
+        "Gravity": -1
+    }
+}
